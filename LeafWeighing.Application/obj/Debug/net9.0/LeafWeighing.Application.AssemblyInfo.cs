@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LeafWeighing.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a4e5efd2de9847ad1988a8ae5fc492599b2656b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad3c276d4da40ea061b1ba9d8ff8ea12429cd239")]
 [assembly: System.Reflection.AssemblyProductAttribute("LeafWeighing.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LeafWeighing.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
